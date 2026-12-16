@@ -1,0 +1,338 @@
+{
+  "nfcorpus_to_scifact": {
+    "0.02": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.008385933273219116,
+        "target_mean_M": 232.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.011992786293958519,
+        "target_mean_M": 145.0108205590622
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.012443642921550944,
+        "target_mean_M": 358.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.014607754733994586,
+        "target_mean_M": 207.05049594229035
+      }
+    },
+    "0.05": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.02651036970243462,
+        "target_mean_M": 118.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.03543733092876465,
+        "target_mean_M": 82.28313796212804
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.02948602344454463,
+        "target_mean_M": 126.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.0350766456266907,
+        "target_mean_M": 89.23624887285843
+      }
+    },
+    "0.10": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.06961226330027051,
+        "target_mean_M": 62.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.08052299368800721,
+        "target_mean_M": 49.15599639314698
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.07051397655545537,
+        "target_mean_M": 63.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.0799819657348963,
+        "target_mean_M": 50.55004508566276
+      }
+    }
+  },
+  "nfcorpus_to_arguana": {
+    "0.02": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.00028551034975017836,
+        "target_mean_M": 232.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.0017130620985010704,
+        "target_mean_M": 46.27980014275518
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.000713775874375446,
+        "target_mean_M": 358.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.0011420413990007134,
+        "target_mean_M": 64.28336902212705
+      }
+    },
+    "0.05": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.0009279086366880798,
+        "target_mean_M": 118.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.007708779443254816,
+        "target_mean_M": 32.154175588865094
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.0013561741613133471,
+        "target_mean_M": 126.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.005995717344753747,
+        "target_mean_M": 34.770877944325484
+      }
+    },
+    "0.10": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.004211277658815131,
+        "target_mean_M": 62.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.02334047109207708,
+        "target_mean_M": 23.763740185581728
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.003925767309064953,
+        "target_mean_M": 63.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.02127052105638829,
+        "target_mean_M": 24.51391862955032
+      }
+    }
+  },
+  "scifact_to_nfcorpus": {
+    "0.02": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.03790546802594995,
+        "target_mean_M": 146.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.027896200185356806,
+        "target_mean_M": 128.8585109669447
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.031510658016682104,
+        "target_mean_M": 194.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.025949953660797026,
+        "target_mean_M": 166.9039233858511
+      }
+    },
+    "0.05": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.07812789620018536,
+        "target_mean_M": 79.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.06746987951807228,
+        "target_mean_M": 74.12357120790855
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.07547111523015136,
+        "target_mean_M": 84.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.06326845844918133,
+        "target_mean_M": 80.83070744516527
+      }
+    },
+    "0.10": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.1305529811553908,
+        "target_mean_M": 47.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.11526104417670684,
+        "target_mean_M": 47.46617238183503
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.1311090515909793,
+        "target_mean_M": 47.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.11417979610750696,
+        "target_mean_M": 48.442693852332404
+      }
+    }
+  },
+  "scifact_to_arguana": {
+    "0.02": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.000713775874375446,
+        "target_mean_M": 146.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.00356887937187723,
+        "target_mean_M": 39.53319057815846
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.0009279086366880798,
+        "target_mean_M": 194.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.0017130620985010704,
+        "target_mean_M": 49.65667380442541
+      }
+    },
+    "0.05": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.002212705210563883,
+        "target_mean_M": 79.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.011563169164882224,
+        "target_mean_M": 28.543183440399716
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.0022840827980014273,
+        "target_mean_M": 84.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.009350463954318343,
+        "target_mean_M": 30.45753033547466
+      }
+    },
+    "0.10": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.008279800142755173,
+        "target_mean_M": 47.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.028979300499643108,
+        "target_mean_M": 22.281227694503926
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.008422555317630262,
+        "target_mean_M": 47.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.027623126338329758,
+        "target_mean_M": 22.577444682369737
+      }
+    }
+  },
+  "arguana_to_nfcorpus": {
+    "0.02": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.17825146740809392,
+        "target_mean_M": 33.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.0850787766450417,
+        "target_mean_M": 62.0302749459376
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.17834414581402533,
+        "target_mean_M": 33.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.09005251776336114,
+        "target_mean_M": 60.4006796416435
+      }
+    },
+    "0.05": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.2541550818659253,
+        "target_mean_M": 21.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.16360827927092988,
+        "target_mean_M": 34.200803212851405
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.25437133147976526,
+        "target_mean_M": 21.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.16601791782514674,
+        "target_mean_M": 33.872412727834416
+      }
+    },
+    "0.10": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.32378745752239724,
+        "target_mean_M": 15.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.2554834723509422,
+        "target_mean_M": 20.823911028730304
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.32313870868087735,
+        "target_mean_M": 15.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.25653382761816496,
+        "target_mean_M": 20.764596848934197
+      }
+    }
+  },
+  "arguana_to_scifact": {
+    "0.02": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.14571686203787196,
+        "target_mean_M": 33.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.06564472497745716,
+        "target_mean_M": 56.36068530207394
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.1471596032461677,
+        "target_mean_M": 33.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.0703336339044184,
+        "target_mean_M": 54.99819657348963
+      }
+    },
+    "0.05": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.2259693417493237,
+        "target_mean_M": 21.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.148512173128945,
+        "target_mean_M": 31.828674481514877
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.22623985572587918,
+        "target_mean_M": 21.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.15121731289449955,
+        "target_mean_M": 31.52028854824166
+      }
+    },
+    "0.10": {
+      "CRC-Fixed-768": {
+        "target_risk": 0.29801623083859335,
+        "target_mean_M": 15.0
+      },
+      "BQ-Band-CRC-768": {
+        "target_risk": 0.23778178539224532,
+        "target_mean_M": 20.01532912533814
+      },
+      "MRL256-Funnel-Fixed-CRC": {
+        "target_risk": 0.29810640216411183,
+        "target_mean_M": 15.0
+      },
+      "MRL256-Funnel-Band-CRC": {
+        "target_risk": 0.23787195671776376,
+        "target_mean_M": 19.94409377817854
+      }
+    }
+  }
+}
